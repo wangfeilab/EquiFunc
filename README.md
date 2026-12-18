@@ -1,6 +1,6 @@
 # EquiFunc
 
-Official code for the paper **"EquiFunc: predicting missense mutation effects by integrating geometric neural networks and pre-trained models"** (*Bioinformatics*, 2026).
+Code for the manuscript **"EquiFunc: predicting missense mutation effects by integrating geometric neural networks and pre-trained models"**.
 
 EquiFunc predicts the functional effects of missense mutations by jointly modeling wild-type (WT) and mutant protein structures. It builds graph representations from 3D coordinates with a **multi-relational equivariant geometric neural network (GVP-GNN)**, integrates **ProtTrans** pretrained sequence embeddings, and performs binary classification of mutations as **gain-of-function (GOF)** or **loss-of-function (LOF)**.
 
@@ -34,17 +34,4 @@ Raw PDB structures (WT / Mutant)
 
 ```bash
 pip install torch torch-geometric torch-cluster transformers scikit-learn imbalanced-learn pandas numpy matplotlib tqdm openpyxl
-```
-
-## Citation
-
-If this code is helpful to your research, please cite our paper:
-
-```bibtex
-@article{euqifunc2026,
-  title   = {EquiFunc: predicting missense mutation effects by integrating geometric neural networks and pre-trained models},
-  author  = {Wang, Fei and Zhang, Jinbo and Pang, Kaifang and Li, Xiaoyan and Chen, Hai and Lei, Xiujuan and Wu, Fang-Xiang and Su, Yansen and Zheng, Chunhou and Xia, Junfeng},
-  journal = {Bioinformatics},
-  year    = {2026},
-}
 ```
