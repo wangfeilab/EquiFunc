@@ -40,11 +40,4 @@ pip install torch torch-geometric torch-cluster transformers scikit-learn imbala
 
 If this code is helpful to your research, please cite our paper:
 
-```bibtex
-@article{euqifunc2026,
-  title   = {EquiFunc: predicting missense mutation effects by integrating geometric neural networks and pre-trained models},
-  author  = {Wang, Fei and Zhang, Jinbo and Pang, Kaifang and Li, Xiaoyan and Chen, Hai and Lei, Xiujuan and Wu, Fang-Xiang and Su, Yansen and Zheng, Chunhou and Xia, Junfeng},
-  journal = {Bioinformatics},
-  year    = {2026},
-}
-```
+
